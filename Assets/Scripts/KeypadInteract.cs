@@ -13,7 +13,7 @@ public class KeypadInteract : MonoBehaviour
     
 
     void Update(){
-        if (isPlayerNear && Input.GetKeyDown(KeyCode.F)){
+        if (isPlayerNear && Input.GetKeyDown(KeyCode.E)){
             KeyPadManager.Instance.OpenKeypad();
             
         }

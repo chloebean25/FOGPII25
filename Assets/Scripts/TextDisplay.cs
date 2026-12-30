@@ -16,7 +16,7 @@ public class TextDisplay : MonoBehaviour
 
     void Update()
     {
-        if (playerInRange && !hasKnocked && Input.GetKeyDown(KeyCode.F))
+        if (playerInRange && !hasKnocked && Input.GetKeyDown(KeyCode.E))
         {
             displayText.SetActive(false);  
             responseText.SetActive(true);  

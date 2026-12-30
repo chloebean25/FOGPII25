@@ -16,7 +16,7 @@ public class PickUpSweetB : MonoBehaviour
         pickupText.SetActive(true);
         if(other.gameObject.CompareTag("Player")){
             
-            if(Input.GetKey(KeyCode.F)){
+            if(Input.GetKey(KeyCode.E)){
                 this.gameObject.SetActive(false);
                 pickupText.SetActive(false);  
                 sweetBlock.SetActive(true);

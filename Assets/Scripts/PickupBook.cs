@@ -20,7 +20,7 @@ public class PickupBook : MonoBehaviour
     void Update()
     {
         // Open book
-        if (playerInRange && !isReading && Input.GetKeyDown(KeyCode.F))
+        if (playerInRange && !isReading && Input.GetKeyDown(KeyCode.E))
         {
             isReading = true;
 
